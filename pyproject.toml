@@ -1,0 +1,24 @@
+[project]
+name = "bedrock-prompt-cli"
+version = "0.1.0"
+description = "Bedrock CLI with recipe-based actions"
+requires-python = ">=3.9"
+dependencies = [
+  "boto3",
+  "typer[all]",
+  "pydantic>=2",
+  "python-dotenv"
+]
+
+[project.scripts]
+cli = "bedrock_prompt_cli.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+package = true
+
+[tool.setuptools.packages.find]
+where = ["src"]

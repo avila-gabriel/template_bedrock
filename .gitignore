@@ -1,0 +1,40 @@
+# .gitignore for bedrock-prompt-cli
+
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+*.class
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# UV (Rust-based Python manager)
+.uv/
+.uv-cache/
+.uv-lock.json
+
+# Astal build artifacts
+*.egg-info/
+*.dist-info/
+build/
+dist/
+
+# Cache and temp
+.cache/
+*.log
+*.tmp
+
+# Local development files
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
